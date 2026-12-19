@@ -35,3 +35,16 @@ python3 -m unittest -v
 ```
 
 The [tests](test_agent.py) cover detours, unreachable goals, budget exhaustion, repeatable traces and the command-line interface. The CLI accepts one JSON request of up to 64 KiB on standard input. Invalid input produces a JSON error on standard error and exit code 2.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["DetourCourier"]
+    root --> n0["agent.py: Agent implementation"]
+    root --> n1["example.json: Structured JSON data / confi"]
+    root --> n2["test_agent.py: Automated test module"]
+    root --> tests["Tests & Verification"]
+```
